@@ -32,7 +32,8 @@ We respect the original license and copyright; generated Go metadata files are u
 
 ## I'm getting “verifying … checksum mismatch” errors. Why is this happening? 
 
-In some circumstances, your build using GoCenter may fail due to a > checksum mismatch error, as seen in the following example output:
+In some circumstances, your build using GoCenter may fail due to a **
+"checksum mismatch"** error, as seen in the following example output:
 
 `go: verifying github.com/stretchr/testify@v1.2.2/go.mod: checksum mismatch`
     `downloaded: h1:feeNGc4w6kAHKczy2DsOK5ETp5a+FskYL7msJ3POvKk=`
