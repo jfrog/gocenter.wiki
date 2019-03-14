@@ -26,13 +26,11 @@ If a module is not found in GoCenter and you want to add it on the spot, you can
 
 ## Inclusion process
 
-To ensure minimal level of quality, a module must meet the inclusion criteria requirements before it can be added to GoCenter (see below).
+To ensure a minimal level of quality, a module must meet the inclusion criteria requirements before it can be added to GoCenter (see below).
 
-Once the package is selected for inclusiuon in GoCenter (for any of the above reasons), GoCenter uses the project's `go-import` metadata to find the project's location.
+Once the package is selected for inclusion in GoCenter (for any of the above reasons), GoCenter uses the project's `go-import` metadata to find the project's location.
 
-1. If GoCenter discovers Go source files with a `mod` file, it packs the module and stores it in GoCenter.
-1. If GoCenter discovers Go source files with [`dep`, `glide`, `govendor`, `godep`, and five other pre-existing dependency descriptors](https://tip.golang.org/pkg/cmd/go/internal/modconv/?m=all#pkg-variables) it will convert them to a `go.mod` file that produces the equivalent build, packs the module and stores it in GoCenter.
-1. If GoCenter discovers Go source files without any dependency descriptor, it will generate an empty `go.mod`, pack the module and store it in GoCenter.
+If GoCenter discovers Go source files with a `mod` file, it packs the module and stores it in GoCenter. Otherwise, it will generate an empty `go.mod`, pack the module and store it in GoCenter.
 
 ### Direct and transitive dependencies
 
