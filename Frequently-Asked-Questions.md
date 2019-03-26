@@ -28,7 +28,7 @@ While we made sure the most popular modules are already in GoCenter, anyone can 
 
 ## How are modules in GoCenter licensed?
 
-We respect the original license and copyright; generated Go metadata files are under the MIT license.
+We respect the original license and copyright.
 
 ## Why is immutability important and don’t GitHub tags provide it?
 
