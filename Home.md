@@ -22,7 +22,6 @@ For more information, review the [Frequently Asked Questions page](./Frequently-
 
 ## How
 
-* [Using GoCenter with the `goc` client](./Using-goc)
 * [Using GoCenter in JFrog Artifactory](./Using-JFrog-Artifactory)
 * [How modules get to GoCenter (and how you can help)](./How-GoCenter-Works)
 
