@@ -10,7 +10,7 @@ Adding a score based on predetermined criteria will benefit developers in seeing
 
 ## Determining the score
 
-The module scoring config file includes all the criteria, their type, and associated weight. The criteria and weight that makes up the score are configured in the [moduleScore-v1.yaml](https://github.com/jfrog/gocenter/blob/master/moduleScore-v1.yaml).
+The module scoring config file includes all the criteria, their type, and associated weight. The criteria and weight that make up the score are configured in the [moduleScore-v1.yaml](https://github.com/jfrog/gocenter/blob/master/moduleScore-v1.yaml).
 
 Here the code sample from the yaml file:
 ```
