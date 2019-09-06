@@ -17,7 +17,7 @@ Here the code sample from the yaml file:
 #Number of stars for the module in Github
 stars:
     type: integer
-    weight: 1/10
+    weight: 0.1
 ```
 
 The first line is a _comment_ that explains the criterion. The second line is the _name_ of the criterion. The third line is the _type_ of criterion. The fourth line is the _weight_ of the criterion.
@@ -29,10 +29,10 @@ For example:
 #Number of stars for the module in Github
 stars:
     type: 1280
-    weight: 1/10
+    weight: 0.1
 ```
 
-**Points calculated = 1280 \* 1/10 = 128**
+**Points calculated = 1280 \* 0.1 = 128**
 
 ```
 #Is there a README available for Github project
