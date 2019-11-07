@@ -40,7 +40,7 @@ stars:
     weight: 0.01
 ```
 
-**Points calculated = 1280 \* 0.1 = 128**
+**Points calculated = 1280 \* 0.01 = 12.8**
 
 ```
 #Is there a README available for Github project
