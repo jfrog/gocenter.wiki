@@ -4,7 +4,7 @@
 
 We would love your feedback as we continue to improve the Go Score! The best ways to provide feedback are:
 
-* Comment on the open [issue](https://github.com/jfrog/gocenter/issues/14) and let us know what changes we should make. 
+* Comment on the [open issue](https://github.com/jfrog/gocenter/issues/14) and let us know what changes we should make. 
 * Download the yaml file and make proposed changes to the criteria or weights and then submit a PR against [the scoring formula](https://github.com/jfrog/gocenter/blob/master/moduleScore.yaml).
 * Email us [gocenter@jfrog.com](mailto:gocenter@jfrog.com) with the subject line “Go Score” and provide your thoughts on creating a better 
 
