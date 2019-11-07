@@ -50,4 +50,4 @@ readMeIsAvailable:
 ```
 **Points calculated = 1 \* 5 = 5**
 
-**Module score = 128 + 5 = 133**
+**Module score = 12.8 + 5 = 17.8**
