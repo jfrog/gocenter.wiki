@@ -41,7 +41,6 @@ In scenarios 1 and 2 above (if the project has dependencies, declared in any mea
 * Must be a public GitHub Repository
   * GitHub-compatible addresses like `gopkg.in` also work
   * Google repositories are covered through the dependency process and GoCenter internal requests (see above), but can't be included by users’ add requests.
-* Must have at least three stars on GitHub.
 * Must be accessible via the GitHub API
   * If this criterion is a problem for you, please file a GitHub Issue, listing the domain and the provider you are using (for example many domains are actually using GitHub, so they're not a problem)
 * The GitHub project should have version tags in the `v<semver>` format, e.g., v1.0.0 as per the Go module standard.  There should be new version tags created within the last year to ensure GoCenter doesn't pull in legacy tags.  If no matching tags are found, GoCenter will consume the latest commit on the master branch.
