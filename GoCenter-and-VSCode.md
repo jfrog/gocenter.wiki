@@ -1,6 +1,6 @@
 # GoCenter Security is now in VSCode
 
-If you’re a Golang developer using Visual Studio Code, keeping at-risk Go Modules out of your apps just got easier, and for free in the [JFrog VSCode Extension](https://marketplace.visualstudio.com/items?itemName=JFrog.jfrog-vscode-extension).
+If you’re a Golang developer using Visual Studio Code, keeping at-risk Go Modules out of your apps just got easier, and for free in the [JFrog VSCode Extension](https://jfrog.com/blog/free-go-module-vulnerability-scanning-in-visual-studio-code/).
 
 GoCenter's integration with VSCode brings live vulnerability information about every public Go Module you’re using directly into your source editor. This means you can be aware of potential risks from your open-source Go Modules and make better choices, even before your first build.
 
