@@ -2,6 +2,88 @@
 
 ## These were awarded by the JFrog GoCenter Team for Achievement in creating top Go Modules!
 
+## May Awards:
+
+<table>
+<tbody>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/drone/drone"><span style="font-weight: 400">github.com/drone/drone</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/inconshreveable/ngrok"><span style="font-weight: 400">github.com/inconshreveable/ngrok</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/hashicorp/vault"><span style="font-weight: 400">github.com/hashicorp/vault</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/wagoodman/dive"><span style="font-weight: 400">github.com/wagoodman/dive</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/k8s.io/apimachinery"><span style="font-weight: 400">k8s.io/apimachinery</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/google/flatbuffers"><span style="font-weight: 400">github.com/google/flatbuffers</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/jesseduffield/lazygit"><span style="font-weight: 400">github.com/jesseduffield/lazygit</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/go.uber.org/zap"><span style="font-weight: 400">go.uber.org/zap</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/codegangsta/cli"><span style="font-weight: 400">github.com/codegangsta/cli</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/mattermost/platform"><span style="font-weight: 400">github.com/mattermost/platform</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/kataras/iris"><span style="font-weight: 400">github.com/kataras/iris</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/revel/revel"><span style="font-weight: 400">github.com/revel/revel</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/rclone/rclone"><span style="font-weight: 400">github.com/rclone/rclone</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/minio/minio"><span style="font-weight: 400">github.com/minio/minio</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/go-gitea/gitea"><span style="font-weight: 400">github.com/go-gitea/gitea</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/kubernetes/minikube"><span style="font-weight: 400">github.com/kubernetes/minikube</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/labstack/echo"><span style="font-weight: 400">github.com/labstack/echo</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/openfaas/faas"><span style="font-weight: 400">github.com/openfaas/faas</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/hashicorp/vault/api"><span style="font-weight: 400">github.com/hashicorp/vault/api</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/golang.org/x/lint"><span style="font-weight: 400">golang.org/x/lint</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/k8s.io/client-go"><span style="font-weight: 400">k8s.io/client-go</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/opencontainers/runc"><span style="font-weight: 400">github.com/opencontainers/runc</span></a></td>
+</tr>
+<tr>
+<td><a href="hhttps://search.gocenter.io/github.com/go-delve/delve"><span style="font-weight: 400">github.com/go-delve/delve</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/imdario/mergo"><span style="font-weight: 400">github.com/imdario/mergo</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/helm/helm"><span style="font-weight: 400">github.com/helm/helm</span></a></td>
+</tr>
+</tbody>
+</table>
+
 ## April Awards:
 
 <table>
