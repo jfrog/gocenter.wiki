@@ -73,7 +73,7 @@
 <td><a href="https://search.gocenter.io/github.com/opencontainers/runc"><span style="font-weight: 400">github.com/opencontainers/runc</span></a></td>
 </tr>
 <tr>
-<td><a href="hhttps://search.gocenter.io/github.com/go-delve/delve"><span style="font-weight: 400">github.com/go-delve/delve</span></a></td>
+<td><a href="https://search.gocenter.io/github.com/go-delve/delve"><span style="font-weight: 400">github.com/go-delve/delve</span></a></td>
 </tr>
 <tr>
 <td><a href="https://search.gocenter.io/github.com/imdario/mergo"><span style="font-weight: 400">github.com/imdario/mergo</span></a></td>
