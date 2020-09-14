@@ -2,6 +2,88 @@
 
 ## These were awarded by the JFrog GoCenter Team for Achievement in creating top Go Modules!
 
+## July Awards:
+
+<table>
+<tbody>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/buger/goreplay"><span style="font-weight: 400">github.com/buger</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/zyedidia/micro"><span style="font-weight: 400">github.com/zyedidia</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/google/gofuzz"><span style="font-weight: 400">github.com/lavalamp</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/xtaci/kcptun"><span style="font-weight: 400">github.com/xtaci/kcptun</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/dgraph-io/dgraph"><span style="font-weight: 400">github.com/dgraph-io/dgraph</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/golang/mock"><span style="font-weight: 400">github.com/golang/mock</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/envoyproxy/envoy"><span style="font-weight: 400">github.com/envoyproxy/envoy</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/inconshreveable/mousetrap"><span style="font-weight: 400">github.com/inconshreveable/mousetrap</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/smartystreets/goconvey"><span style="font-weight: 400">github.com/smartystreets/goconvey</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/google/cadvisor"><span style="font-weight: 400">github.com/google/cadvisor</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/go-ini/ini"><span style="font-weight: 400">github.com/go-ini/ini</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/docker/distribution"><span style="font-weight: 400">github.com/docker/distribution</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/apache/thrift"><span style="font-weight: 400">github.com/apache/thrift</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/googleapis/gnostic"><span style="font-weight: 400">github.com/googleapis/gnostic</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/mitchellh/packer"><span style="font-weight: 400">github.com/mitchellh/packer</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/grpc/grpc-go"><span style="font-weight: 400">github.com/grpc/grpc-go</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/fogleman/primitive"><span style="font-weight: 400">github.com/fogleman/primitive</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/emicklei/go-restful"><span style="font-weight: 400">github.com/emicklei/go-restful</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/valyala/fasthttp"><span style="font-weight: 400">github.com/valyala/fasthttp</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/miekg/dns"><span style="font-weight: 400">github.com/miekg/dns</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/k8s.io/api"><span style="font-weight: 400">k8s.io/api</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/ncw/rclone"><span style="font-weight: 400">github.com/ncw/rclone</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/gopkg.in/labstack/echo.v3"><span style="font-weight: 400">gopkg.in/labstack/echo.v3</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/gopkg.in/gorilla/websocket.v1"><span style="font-weight: 400">gopkg.in/gorilla/websocket.v1</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/apple/foundationdb/bindings/go"><span style="font-weight: 400">https://github.com/apple/foundationdb</span></a></td>
+</tr>
+</tbody>
+</table>
+
 ## June Awards:
 
 <table>
