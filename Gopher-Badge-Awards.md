@@ -37,7 +37,7 @@
 <td><a href="https://search.gocenter.io/github.com/dutchcoders/transfer.sh"><span style="font-weight: 400">github.com/dutchcoders/transfer.sh</span></a></td>
 </tr>
 <tr>
-<td><a href="https://search.gocenter.io/github.com/PuerkitoBio/goquery"><span style="font-weight: 400">github.com/PuerkitoBio/goquery</span></a></td>
+<td><a href="https://search.gocenter.io/github.com/nats-io/gnatsd"><span style="font-weight: 400">github.com/nats-io/gnatsd</span></a></td>
 </tr>
 <tr>
 <td><a href="https://search.gocenter.io/github.com/ipfs/go-ipfs"><span style="font-weight: 400">github.com/ipfs/go-ipfs</span></a></td>
