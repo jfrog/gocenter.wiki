@@ -2,6 +2,170 @@
 
 ## These were awarded by the JFrog GoCenter Team for Achievement in creating top Go Modules!
 
+## September Awards:
+
+<table>
+<tbody>
+<tr>
+<td><a href="https://search.gocenter.io/k8s.io/kube-openapi"><span style="font-weight: 400">k8s.io/kube-openapi</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/kr/pty"><span style="font-weight: 400">github.com/kr/pty</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/gizak/termui/v3"><span style="font-weight: 400">github.com/gizak/termui/v3</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/esimov/caire"><span style="font-weight: 400">github.com/esimov/caire</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/google/gvisor"><span style="font-weight: 400">github.com/google/gvisor</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/bcicen/ctop"><span style="font-weight: 400">github.com/bcicen/ctop</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/rkt/rkt"><span style="font-weight: 400">github.com/rkt/rkt</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/gocolly/colly"><span style="font-weight: 400">github.com/gocolly/colly</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/rancher/k3s"><span style="font-weight: 400">github.com/rancher/k3s</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/dutchcoders/transfer.sh"><span style="font-weight: 400">github.com/dutchcoders/transfer.sh</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/PuerkitoBio/goquery"><span style="font-weight: 400">github.com/PuerkitoBio/goquery</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/ipfs/go-ipfs"><span style="font-weight: 400">github.com/ipfs/go-ipfs</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/PuerkitoBio/goquery"><span style="font-weight: 400">github.com/PuerkitoBio/goquery</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/go.opencensus.io"><span style="font-weight: 400">go.opencensus.io</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/vitess.io/vitess"><span style="font-weight: 400">vitess.io/vitess</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/gregjones/httpcache"><span style="font-weight: 400">github.com/gregjones/httpcache</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/chrislusf/seaweedfs"><span style="font-weight: 400">github.com/chrislusf/seaweedfs</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/docker/go-connections"><span style="font-weight: 400">github.com/docker/go-connections</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/google/tink"><span style="font-weight: 400">github.com/google/tink</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/hashicorp/serf"><span style="font-weight: 400">github.com/hashicorp/serf</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/asciimoo/wuzz"><span style="font-weight: 400">github.com/asciimoo/wuzz</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/gopkg.in/fsnotify.v1"><span style="font-weight: 400">gopkg.in/fsnotify.v1</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/asaskevich/govalidator"><span style="font-weight: 400">github.com/asaskevich/govalidator</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/dinedal/textql"><span style="font-weight: 400">github.com/dinedal/textql</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/go.uber.org/atomic"><span style="font-weight: 400">go.uber.org/atomic</span></a></td>
+</tr>
+</tbody>
+</table>
+
+## August Awards:
+
+<table>
+<tbody>
+<tr>
+<td><a href="https://search.gocenter.io/gopkg.in/redis.v2"><span style="font-weight: 400">gopkg.in/redis.v2</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/grafana/loki"><span style="font-weight: 400">github.com/grafana/loki</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/urfave/negroni"><span style="font-weight: 400">github.com/urfave/negroni</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/Shopify/sarama"><span style="font-weight: 400">github.com/Shopify/sarama</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/hashicorp/go-multierror"><span style="font-weight: 400">github.com/hashicorp/go-multierror</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/elazarl/goproxy"><span style="font-weight: 400">github.com/elazarl/goproxy</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/openshift/origin"><span style="font-weight: 400">github.com/openshift/origin</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/ory/hydra"><span style="font-weight: 400">github.com/ory/hydra</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/urfave/cli/v2"><span style="font-weight: 400">github.com/urfave/cli/v2</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/satori/go.uuid"><span style="font-weight: 400">github.com/satori/go.uuid</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/coreybutler/nvm-windows"><span style="font-weight: 400">github.com/coreybutler/nvm-windows</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/docker/go-units"><span style="font-weight: 400">github.com/docker/go-units</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/coreybutler/nvm-windows"><span style="font-weight: 400">github.com/coreybutler/nvm-windows</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/kubernetes/kops"><span style="font-weight: 400">github.com/kubernetes/kops</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/fatih/color"><span style="font-weight: 400">github.com/fatih/color</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/google/grumpy"><span style="font-weight: 400">github.com/google/grumpy</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/apple/foundationdb"><span style="font-weight: 400">github.com/apple/foundationdb</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/coreos/rkt"><span style="font-weight: 400">github.com/coreos/rkt</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/vmware/harbor"><span style="font-weight: 400">github.com/vmware/harbor</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/gizak/termui"><span style="font-weight: 400">github.com/gizak/termui</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/NVIDIA/nvidia-docker"><span style="font-weight: 400">github.com/NVIDIA/nvidia-docker</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/emirpasic/gods"><span style="font-weight: 400">github.com/emirpasic/gods</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/stretchr/objx"><span style="font-weight: 400">github.com/stretchr/objx</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/jmoiron/sqlx"><span style="font-weight: 400">github.com/jmoiron/sqlx</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/uber/jaeger"><span style="font-weight: 400">github.com/uber/jaeger</span></a></td>
+</tr>
+</tbody>
+</table>
+
 ## July Awards:
 
 <table>
