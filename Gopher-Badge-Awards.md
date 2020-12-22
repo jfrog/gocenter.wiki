@@ -2,6 +2,88 @@
 
 ## These were awarded by the JFrog GoCenter Team for Achievement in creating top Go Modules!
 
+## November Awards:
+
+<table>
+<tbody>
+<tr>
+<td><a href="https://search.gocenter.io/gopkg.in/src-d/go-git.v4"><span style="font-weight: 400">gopkg.in/src-d/go-git.v4</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/gravitational/teleport"><span style="font-weight: 400">github.com/gravitational/teleport</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/fatih/structs"><span style="font-weight: 400">github.com/fatih/structs</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/shirou/gopsutil"><span style="font-weight: 400">github.com/shirou/gopsutil</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/go-openapi/spec"><span style="font-weight: 400">github.com/go-openapi/spec</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/Azure/go-autorest"><span style="font-weight: 400">github.com/Azure/go-autorest</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/codegangsta/negroni"><span style="font-weight: 400">github.com/codegangsta/negroni</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/opentracing/opentracing-go"><span style="font-weight: 400">github.com/opentracing/opentracing-go</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/magiconair/properties"><span style="font-weight: 400">github.com/magiconair/properties</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/evanphx/json-patch"><span style="font-weight: 400">github.com/evanphx/json-patch</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/opentracing/opentracing-go"><span style="font-weight: 400">github.com/opentracing/opentracing-go</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/apex/up"><span style="font-weight: 400">github.com/apex/up</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/Netflix/chaosmonkey"><span style="font-weight: 400">github.com/Netflix/chaosmonkey</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/Netflix/chaosmonkey"><span style="font-weight: 400">github.com/Netflix/chaosmonkey</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/peterbourgon/diskv"><span style="font-weight: 400">github.com/peterbourgon/diskv</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/andlabs/ui"><span style="font-weight: 400">github.com/andlabs/ui</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/go-chi/chi"><span style="font-weight: 400">github.com/go-chi/chi</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/go-chi/chi"><span style="font-weight: 400">github.com/go-chi/chi</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/opencontainers/image-spec"><span style="font-weight: 400">github.com/opencontainers/image-spec</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/coreos/pkg"><span style="font-weight: 400">github.com/coreos/pkg</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/attic-labs/noms"><span style="font-weight: 400">github.com/attic-labs/noms</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/future-architect/vuls"><span style="font-weight: 400">github.com/future-architect/vuls</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/github/gh-ost"><span style="font-weight: 400">github.com/github/gh-ost</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/sjwhitworth/golearn"><span style="font-weight: 400">github.com/sjwhitworth/golearn</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/nats-io/nats-server"><span style="font-weight: 400">github.com/nats-io/nats-server</span></a></td>
+</tr>
+</tbody>
+</table>
+
 ## October Awards:
 
 <table>
