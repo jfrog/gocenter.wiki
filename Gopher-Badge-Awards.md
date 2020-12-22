@@ -2,6 +2,88 @@
 
 ## These were awarded by the JFrog GoCenter Team for Achievement in creating top Go Modules!
 
+## October Awards:
+
+<table>
+<tbody>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/senorprogrammer/wtf"><span style="font-weight: 400">github.com/senorprogrammer/wtf</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/pborman/uuid"><span style="font-weight: 400">github.com/pborman/uuid</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/micro/go-micro"><span style="font-weight: 400">github.com/micro/go-micro</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/gopkg.in/stretchr/testify.v1"><span style="font-weight: 400">gopkg.in/stretchr/testify.v1</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/ibuildthecloud/k3s"><span style="font-weight: 400">github.com/ibuildthecloud/k3s</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/youtube/vitess"><span style="font-weight: 400">github.com/youtube/vitess</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/git.apache.org/thrift.git"><span style="font-weight: 400">git.apache.org/thrift.git</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/stretchrcom/testify"><span style="font-weight: 400">github.com/stretchrcom/testify</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/peterq/pan-light/qt"><span style="font-weight: 400">github.com/peterq/pan-light/qt</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/go-redis/redis"><span style="font-weight: 400">github.com/go-redis/redis</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/gocloud.dev"><span style="font-weight: 400">gocloud.dev</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/cyfdecyf/cow"><span style="font-weight: 400">github.com/cyfdecyf/cow</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/apex/apex"><span style="font-weight: 400">github.com/apex/apex</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/Masterminds/glide"><span style="font-weight: 400">github.com/Masterminds/glide</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/google/brotli"><span style="font-weight: 400">github.com/google/brotli</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/uber-go/zap"><span style="font-weight: 400">github.com/uber-go/zap</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/go.uber.org/atomic"><span style="font-weight: 400">go.uber.org/atomic</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/nats-io/gnatsd"><span style="font-weight: 400">github.com/nats-io/gnatsd</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/iawia002/annie"><span style="font-weight: 400">github.com/iawia002/annie</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/restic/restic"><span style="font-weight: 400">github.com/restic/restic</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/GoogleContainerTools/skaffold"><span style="font-weight: 400">github.com/GoogleContainerTools/skaffold</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/influxdata/telegraf"><span style="font-weight: 400">github.com/influxdata/telegraf</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/influxdata/telegraf"><span style="font-weight: 400">github.com/influxdata/telegraf</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/git-lfs/git-lfs"><span style="font-weight: 400">github.com/git-lfs/git-lfs</span></a></td>
+</tr>
+<tr>
+<td><a href="https://search.gocenter.io/github.com/shirou/gopsutil"><span style="font-weight: 400">github.com/shirou/gopsutil</span></a></td>
+</tr>
+</tbody>
+</table>
+
 ## September Awards:
 
 <table>
